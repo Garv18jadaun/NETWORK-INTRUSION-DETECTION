@@ -14,7 +14,7 @@ Dataset
 The model is trained and evaluated using the NSL-KDD dataset, a refined version of the KDD Cup 1999 dataset that addresses redundancy and imbalance issues present in the original data.
 
 Dataset access:
-https://www.unb.ca/cic/datasets/nsl.html
+https://www.kaggle.com/datasets/sampadab17/network-intrusion-detection
 
 The dataset consists of 41 features representing different characteristics of network connections, including both categorical and numerical attributes, along with labeled classes indicating normal or attack behavior.
 
